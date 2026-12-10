@@ -35,6 +35,8 @@ def main():
                         *map(str, sorted((root / "src").rglob("*.java")))], check=True)
         packed = Path(temp) / out.name
         with ZipFile(packed, "w") as archive:
+            archive.writestr(ZipInfo("META-INF/LICENSE"), (root / "LICENSE").read_bytes(),
+                             compress_type=ZIP_DEFLATED)
             for directory in (classes, root / "resources"):
                 for path in sorted(directory.rglob("*")):
                     if path.is_file():

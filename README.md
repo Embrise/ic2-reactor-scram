@@ -36,3 +36,7 @@ python build.py <服务端目录> <srg_merged_minecraft.jar>
 ```
 
 构建产物为 `build/ic2-reactor-scram-<版本号>.jar`。安装时停服，将 JAR 放入服务端 `mods` 目录，替换已有的同一模组文件后再启动。
+
+## 许可证
+
+IC2 紧急停堆的源码及发布的 1.0.0 模组采用 [MIT 许可证](LICENSE)，版权所有 © 2026 Embrise。分发本模组或包含其实质部分的修改版时，请一并保留版权声明和许可全文。1.0.0 发布页提供独立的 `LICENSE.txt`；此后的构建会将同一份许可写入 JAR 的 `META-INF/LICENSE`。
