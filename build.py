@@ -25,7 +25,7 @@ def main():
         if not jar.is_file():
             parser.error(f"Missing dependency: {jar}")
 
-    out = root / "build/ic2-reactor-scram-1.0.0-beta.1.jar"
+    out = root / "build/ic2-reactor-scram-1.0.0.jar"
     out.parent.mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory(dir=out.parent) as temp:
         classes = Path(temp) / "classes"

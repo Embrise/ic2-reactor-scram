@@ -10,7 +10,7 @@ import cpw.mods.fml.common.Mod;
 import cpw.mods.fml.common.event.FMLInitializationEvent;
 import net.minecraftforge.common.MinecraftForge;
 
-@Mod(modid = "ic2reactorscram", name = "IC2 Reactor SCRAM", version = "1.0.0-beta.1",
+@Mod(modid = "ic2reactorscram", name = "IC2 Reactor SCRAM", version = "1.0.0",
         dependencies = "required-after:IC2;required-after:gregtech;required-after:serverutilities", acceptableRemoteVersions = "*")
 @LateMixin
 public final class ReactorProtection implements ILateMixinLoader {
