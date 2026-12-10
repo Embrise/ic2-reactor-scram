@@ -1,0 +1,51 @@
+# IDE and workstation settings
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Build outputs and locally supplied game dependencies
+/build/
+/out/
+/libs/
+*.class
+*.jar
+*.jar.disabled
+*.zip
+__pycache__/
+*.py[cod]
+
+# Local server instances, saves, logs, and administration files
+/run/
+/server/
+/mods/
+/config/
+/World/
+/world/
+/saves/
+/backups/
+/logs/
+/crash-reports/
+*.log
+server.properties
+ops.json
+whitelist.json
+usercache.json
+playerdata/
+banned-ips.json
+banned-players.json
+*.mca
+
+# Local credentials and environment overrides
+.ssh/
+id_ed25519
+id_rsa
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+local.properties
